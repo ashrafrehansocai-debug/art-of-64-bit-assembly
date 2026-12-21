@@ -38,3 +38,23 @@ based on Randall Hyde's book.
 Develop strong x86-64 Assembly programming,
 computer architecture, debugging and reverse
 engineering skills.
+
+## Lesson 2 - CPU Instructions and Machine Code
+
+### Topics
+- Instruction Fetch and Decode
+- Instruction Execution
+- Assembly Instruction Anatomy
+- Immediate Operands
+- Register Operands
+- Memory Operands
+- Little-Endian Representation
+- Machine Code Inspection
+- C and Assembly Integration
+
+### Practical Lab
+Implemented an Assembly function that adds
+two integers and called it from a C program.
+
+### Result
+Result = 30
