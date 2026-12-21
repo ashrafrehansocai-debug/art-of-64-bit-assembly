@@ -58,3 +58,24 @@ two integers and called it from a C program.
 
 ### Result
 Result = 30
+
+## Lesson 3 - CPU Registers and Data Movement
+
+### Topics
+- General Purpose Registers
+- Register Aliases
+- 64-bit, 32-bit, 16-bit and 8-bit Registers
+- Zero Extension on 32-bit Register Writes
+- MOV Instruction
+- Memory Operands
+- LEA Instruction
+
+### Practical Lab
+Implemented three Assembly functions to
+observe the effects of writing to RAX, EAX,
+AX and AL.
+
+### Results
+- EAX write: Upper 32 bits are zeroed.
+- AX write: Upper 48 bits are preserved.
+- AL write: Upper 56 bits are preserved.
